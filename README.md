@@ -1,30 +1,38 @@
-# 🚀 Hola, soy Cristian Felipe González Díaz 👋
+# 🚀 Hola, soy Cristian González Díaz 👋
 
-Bienvenido/a a mi perfil de GitHub. Soy un apasionado por la **Inteligencia Artificial**, la optimización de flujos de trabajo con **Google Gemini**, el desarrollo con **Python** y la implementación de soluciones tecnológicas aplicadas.
-
----
-
-### 🛠️ Áreas de Enfoque e Interés
-- 🤖 **Ingeniería de Prompts & Gems:** Diseño e implementación de *System Prompts* de alta fidelidad y arquitecturas para IA generativa.
-- 🐍 **Desarrollo en Python & Integración de APIs:** Automatización, procesamiento de datos e integración con la API de Gemini.
-- ⚡ **Sistemas & Tecnología:** Instalaciones y proyectos de eficiencia tecnológica y energética.
+Bienvenido/a a mi perfil de GitHub. Soy desarrollador en aprendizaje continuo enfocado en **Inteligencia Artificial**, **Prompt Engineering** y desarrollo de soluciones tecnológicas aplicadas. Actualmente estoy impulsando proyectos de consultoría TI, gobernanza de IA y sistemas territoriales.
 
 ---
 
-### 📂 Proyectos Destacados
+## 🛠️ Áreas de Enfoque e Interés
 
-- 🌟 **[High-Fidelity Gems](https://github.com/Cris-Diaz-EP/high-fidelity-gems)**  
-  *Colección estructurada de Gems y System Prompts de alta precisión para Google Gemini, con guías de arquitectura y mejores prácticas.*
-
-- 📱 **[QR Gemini Generator](https://github.com/Cris-Diaz-EP/qr-gemini-generator)**  
-  *Generador dinámico de códigos QR integrando la API de Google Gemini para procesamiento de información estructurada.*
+* 🌳 **Gobernanza de IA & Prompt Engineering:** Diseño de *System Prompts* de alta precisión, arquitecturas de Gems para Google Gemini y marcos de privacidad/anonimización local de datos.
+* 🐍 **Desarrollo en Python & API Integration:** Automatización de flujos de trabajo, procesamiento de información e integración con la API de Gemini, Claude y herramientas de desarrollo.
+* 🛰️ **Sistemas Territoriales & Tecnología:** Desarrollo de soluciones de alerta temprana y eficiencia tecnológica aplicada a entornos locales.
 
 ---
 
-### 🌐 Conéctate conmigo
+## 📁 Proyectos Destacados
 
-- 💼 **LinkedIn:** [Cristian Felipe González Díaz](https://www.linkedin.com/in/cristian-felipe-gonz%C3%A1lez-d%C3%ADaz-396714338/)
-- 💻 **GitHub:** [@Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
+* 🌳 **[Protocolo Azimut](https://github.com/Cris-Diaz-EP)** *(En desarrollo)*  
+  *Marco metodológico y protocolo de gobernanza para el uso responsable de IA generativa, enfocado en anonimización local de datos, clasificación de riesgo y validación humana obligatoria.*
+
+* 🛡️ **[Kuñul Mapu Shield](https://github.com/Cris-Diaz-EP)** *(En desarrollo)*  
+  *Sistema de alerta temprana territorial diseñado para la gestión y respuesta comunitaria ante emergencias.*
+
+* 🌟 **High-Fidelity Gems**  
+  *Colección estructurada de Gems y System Prompts para Google Gemini con guías de arquitectura.*
+
+* 📱 **QR Gemini Generator**  
+  *Generador dinámico de códigos QR integrando la API de Google Gemini para procesamiento de datos.*
 
 ---
-*✨ "Explorando la intersección entre la tecnología, la automatización y la inteligencia artificial."*
+
+## 🌐 Conéctate conmigo
+
+* 💼 **LinkedIn:** [Cristian Felipe González Díaz](https://linkedin.com/in/...)
+* 💻 **GitHub:** [@Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
+
+---
+
+> *"Desarrollando tecnología con enfoque en la privacidad, la gobernanza y el impacto territorial."*
