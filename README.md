@@ -1,4 +1,4 @@
-# 🚀 Hola, soy Cristian González Díaz 👋
+# 🚀 Hola, soy Cris 👋
 
 Bienvenido/a a mi perfil de GitHub. Soy desarrollador en aprendizaje continuo enfocado en **Inteligencia Artificial**, **Prompt Engineering** y desarrollo de soluciones tecnológicas aplicadas. Actualmente estoy impulsando proyectos de consultoría TI, gobernanza de IA y sistemas territoriales.
 
