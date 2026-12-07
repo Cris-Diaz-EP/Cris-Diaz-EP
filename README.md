@@ -1,38 +1,48 @@
-# 🚀 Hola, soy Cris 👋
+# Cristian Felipe González Díaz (`@Cris-Diaz-EP`)
 
-Bienvenido/a a mi perfil de GitHub. Soy desarrollador en aprendizaje continuo enfocado en **Inteligencia Artificial**, **Prompt Engineering** y desarrollo de soluciones tecnológicas aplicadas. Actualmente estoy impulsando proyectos de consultoría TI, gobernanza de IA y sistemas territoriales.
-
----
-
-## 🛠️ Áreas de Enfoque e Interés
-
-* 🌳 **Gobernanza de IA & Prompt Engineering:** Diseño de *System Prompts* de alta precisión, arquitecturas de Gems para Google Gemini y marcos de privacidad/anonimización local de datos.
-* 🐍 **Desarrollo en Python & API Integration:** Automatización de flujos de trabajo, procesamiento de información e integración con la API de Gemini, Claude y herramientas de desarrollo.
-* 🛰️ **Sistemas Territoriales & Tecnología:** Desarrollo de soluciones de alerta temprana y eficiencia tecnológica aplicada a entornos locales.
+Especialista en **Arquitectura de Prompts**, **Gobernanza de Inteligencia Artificial (HITV)** y **Desarrollo Determinista en Python**. Diseño sistemas modulares, auditables y bajo control humano (*Human-in-the-Vision*), combinando validación *fail-closed*, minimización de datos y automatización aplicada.
 
 ---
 
-## 📁 Proyectos Destacados
+## Áreas de Enfoque
 
-* 🌳 **[Protocolo Azimut](https://github.com/Cris-Diaz-EP)** *(En desarrollo)*  
-  *Marco metodológico y protocolo de gobernanza para el uso responsable de IA generativa, enfocado en anonimización local de datos, clasificación de riesgo y validación humana obligatoria.*
-
-* 🛡️ **[Kuñul Mapu Shield](https://github.com/Cris-Diaz-EP)** *(En desarrollo)*  
-  *Sistema de alerta temprana territorial diseñado para la gestión y respuesta comunitaria ante emergencias.*
-
-* 🌟 **High-Fidelity Gems**  
-  *Colección estructurada de Gems y System Prompts para Google Gemini con guías de arquitectura.*
-
-* 📱 **QR Gemini Generator**  
-  *Generador dinámico de códigos QR integrando la API de Google Gemini para procesamiento de datos.*
+- **Gobernanza de IA & Arquitectura de Prompts:** Diseño de instrucciones de sistema de alta fidelidad, marcos de control operativo, anonimización local previa a modelos en la nube y supervisión humana obligatoria (**HITV — Human-in-the-Vision**).
+- **Desarrollo en Python & Sistemas Deterministas:** Automatización de flujos, evaluación técnica verificable, validación estricta de entradas y cobertura con pruebas unitarias (`unittest`).
+- **Tecnología Aplicada & Resiliencia Territorial:** Formulación y desarrollo de soluciones de alerta temprana y gestión comunitaria ante emergencias.
 
 ---
 
-## 🌐 Conéctate conmigo
+## Repositorios Públicos (Portafolio Técnico)
 
-* 💼 **LinkedIn:** [Cristian Felipe González Díaz](https://linkedin.com/in/...)
-* 💻 **GitHub:** [@Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
+- **[`n3n`](https://github.com/Cris-Diaz-EP/n3n)**  
+  Motor de evaluación determinista con validación *fail-closed*, trazabilidad de criterios y compuerta de supervisión humana (**HITL**) para auditar ofertas y flujos técnicos con evidencia verificable.
+
+- **[`high-fidelity-gems`](https://github.com/Cris-Diaz-EP/high-fidelity-gems)**  
+  Arquitectura modular de prompts y diseño de asistentes especializados (*Gems*) de alta fidelidad con gobernanza, separación de responsabilidades y control operativo.
+
+- **[`qr-gemini-generator`](https://github.com/Cris-Diaz-EP/qr-gemini-generator)**  
+  Utilidad en Python para generación determinista de códigos QR a partir de configuraciones estructuradas (`links.json`), con sanitización de nombres, validación de URLs y pruebas unitarias automatizadas.
 
 ---
 
-> *"Desarrollando tecnología con enfoque en la privacidad, la gobernanza y el impacto territorial."*
+## Líneas de I+D en Desarrollo
+
+- **Protocolo Azimut** *(Arquitectura y Gobernanza de IA)*  
+  Marco metodológico para el uso responsable y auditable de IA generativa, basado en seudonimización local de entidades, clasificación de riesgo y validación humana (**HITV**).
+
+- **Kuñul Mapu Shield** *(Sistemas Territoriales)*  
+  Sistema de alerta temprana y coordinación comunitaria diseñado para fortalecer la respuesta local ante emergencias.
+
+---
+
+## Contacto
+
+- **LinkedIn:** [Cristian Felipe González Díaz](https://www.linkedin.com/in/cristian-gonzalez-diaz-azimut/)
+- **GitHub:** [@Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
+- **Correo directo:** [azimut.protocol@proton.me](mailto:azimut.protocol@proton.me)
+
+---
+
+> *"Tecnología auditable, gobernanza centrada en la persona y control determinista sobre cada salida."*
+
+*Copyright © 2026 Cristian Felipe González Díaz (`@Cris-Diaz-EP`). Todos los derechos reservados. Los repositorios públicos de este perfil se comparten únicamente con fines de demostración técnica y portafolio profesional.*
