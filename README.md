@@ -1,12 +1,12 @@
 # Cristian Felipe González Díaz (`@Cris-Diaz-EP`)
 
-Especialista en **Arquitectura de Prompts**, **Gobernanza de Inteligencia Artificial (HITV)** y **Desarrollo Determinista en Python**. Diseño sistemas modulares, auditables y bajo control humano (*Human-in-the-Vision*), combinando validación *fail-closed*, minimización de datos y automatización aplicada.
+Especialista en **Arquitectura de Prompts**, **Gobernanza de Inteligencia Artificial** y **Desarrollo Determinista en Python**. Diseño sistemas modulares y auditables con validación *fail-closed*, minimización de datos y supervisión humana (*Human-in-the-Loop*).
 
 ---
 
 ## Áreas de Enfoque
 
-- **Gobernanza de IA & Arquitectura de Prompts:** Diseño de instrucciones de sistema de alta fidelidad, marcos de control operativo, anonimización local previa a modelos en la nube y supervisión humana obligatoria (**HITV — Human-in-the-Vision**).
+- **Gobernanza de IA & Arquitectura de Prompts:** Diseño de instrucciones de sistema de alta fidelidad, marcos de control operativo, anonimización local previa a modelos en la nube y validación humana obligatoria (**HITL**).
 - **Desarrollo en Python & Sistemas Deterministas:** Automatización de flujos, evaluación técnica verificable, validación estricta de entradas y cobertura con pruebas unitarias (`unittest`).
 - **Tecnología Aplicada & Resiliencia Territorial:** Formulación y desarrollo de soluciones de alerta temprana y gestión comunitaria ante emergencias.
 
@@ -25,12 +25,12 @@ Especialista en **Arquitectura de Prompts**, **Gobernanza de Inteligencia Artifi
 
 ---
 
-## Líneas de I+D en Desarrollo
+## Líneas de I+D y Etapa de Pruebas
 
-- **Protocolo Azimut** *(Arquitectura y Gobernanza de IA)*  
-  Marco metodológico para el uso responsable y auditable de IA generativa, basado en seudonimización local de entidades, clasificación de riesgo y validación humana (**HITV**).
+- **Protocolo Azimut & Marco HITV (*Human-in-the-Vision*)** *(En diseño y validación experimental)*  
+  Marco metodológico y conceptual en etapa de pruebas para el uso auditable de IA generativa, enfocado en seudonimización local de entidades, clasificación de riesgo y preservación del criterio humano.
 
-- **Kuñul Mapu Shield** *(Sistemas Territoriales)*  
+- **Kuñul Mapu Shield** *(En desarrollo)*  
   Sistema de alerta temprana y coordinación comunitaria diseñado para fortalecer la respuesta local ante emergencias.
 
 ---
