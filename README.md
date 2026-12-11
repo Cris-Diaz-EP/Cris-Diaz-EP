@@ -1,41 +1,52 @@
 # Cristian Felipe González Díaz (`@Cris-Diaz-EP`)
 
-Especialista en **Arquitectura de Prompts**, **Gobernanza de Inteligencia Artificial** y **Desarrollo Determinista en Python**. Diseño sistemas modulares y auditables con validación *fail-closed*, minimización de datos y supervisión humana (*Human-in-the-Loop*).
+### Orquestador de IAs | Desarrollo Python, Gobernanza & QA
+
+Especialista en arquitectura de instrucciones de alta fidelidad, desarrollo determinista en Python y aseguramiento de calidad (**QA**) para flujos asistidos por Inteligencia Artificial. Diseño sistemas modulares y auditables bajo arquitectura *fail-closed*, minimización de datos y supervisión humana obligatoria (**HITL**).
 
 ---
 
-## Áreas de Enfoque
+## Pilares de Trabajo y Metodología
 
-- **Gobernanza de IA & Arquitectura de Prompts:** Diseño de instrucciones de sistema de alta fidelidad, marcos de control operativo, anonimización local previa a modelos en la nube y validación humana obligatoria (**HITL**).
-- **Desarrollo en Python & Sistemas Deterministas:** Automatización de flujos, evaluación técnica verificable, validación estricta de entradas y cobertura con pruebas unitarias (`unittest`).
-- **Tecnología Aplicada & Resiliencia Territorial:** Formulación y desarrollo de soluciones de alerta temprana y gestión comunitaria ante emergencias.
+### 1. Orquestación de IAs & Arquitectura de Prompts
+- Diseño de *Master Skill Codes* e instrucciones de sistema modulares con separación estricta de responsabilidades.
+- Flujos multimodelo con compuertas de validación humana (**HITL**) para evitar ejecución no autorizada, alucinaciones o deriva de contexto.
+- Seudonimización local previa al envío de información hacia modelos en la nube (`[CATEGORÍA_TIPO_n]`).
 
----
+### 2. Desarrollo Determinista en Python
+- Construcción de motores de validación y utilidades reproducibles con reglas explícitas y cero ambigüedad.
+- Sanitización estricta de entradas, validación de esquemas estructurados (`JSON`) y manejo controlado de errores.
+- Cobertura mediante pruebas unitarias automatizadas (`unittest`) con tiempos de ejecución y trazabilidad medibles.
 
-## Repositorios Públicos (Portafolio Técnico)
-
-- **[`n3n`](https://github.com/Cris-Diaz-EP/n3n)**  
-  Motor de evaluación determinista con validación *fail-closed*, trazabilidad de criterios y compuerta de supervisión humana (**HITL**) para auditar ofertas y flujos técnicos con evidencia verificable.
-
-- **[`high-fidelity-gems`](https://github.com/Cris-Diaz-EP/high-fidelity-gems)**  
-  Arquitectura modular de prompts y diseño de asistentes especializados (*Gems*) de alta fidelidad con gobernanza, separación de responsabilidades y control operativo.
-
-- **[`qr-gemini-generator`](https://github.com/Cris-Diaz-EP/qr-gemini-generator)**  
-  Utilidad en Python para generación determinista de códigos QR a partir de configuraciones estructuradas (`links.json`), con sanitización de nombres, validación de URLs y pruebas unitarias automatizadas.
+### 3. Gobernanza, Auditoría & Aseguramiento de Calidad (QA)
+- Diseño de marcos operativos auditables orientados a cumplimiento técnico, trazabilidad de decisiones y protección de propiedad intelectual.
+- Pruebas de estrés y evaluación adversarial contra inyección de instrucciones (*prompt injection*), evasión de reglas y suplantación de autoridad.
+- Documentación técnica estructurada con cadena verificable de arquitectura, pruebas y operación.
 
 ---
 
-## Líneas de I+D y Etapa de Pruebas
+## Portafolio Técnico (Repositorios Públicos)
 
-- **Protocolo Azimut & Marco HITV (*Human-in-the-Vision*)** *(En diseño y validación experimental)*  
-  Marco metodológico y conceptual en etapa de pruebas para el uso auditable de IA generativa, enfocado en seudonimización local de entidades, clasificación de riesgo y preservación del criterio humano.
+- **[`modo-blindado`](https://github.com/Cris-Diaz-EP/modo-blindado)** — *Gobernanza & Orquestación de Prompts*
+  Arquitectura de instrucción operativa (*Skill*) de alta fidelidad con validación estricta, control de calidad documental y compuerta de supervisión humana (**HITL**). Incluye cadena completa de documentación técnica y criterios de pruebas funcionales con datos ficticios.
 
-- **Kuñul Mapu Shield** *(En desarrollo)*  
-  Sistema de alerta temprana y coordinación comunitaria diseñado para fortalecer la respuesta local ante emergencias.
+- **[`n3n`](https://github.com/Cris-Diaz-EP/n3n)** — *Motor de Evaluación Determinista & QA*
+  Sistema de evaluación y exportación determinista con arquitectura *fail-closed*, descomposición controlada de requisitos, bloqueo de ambigüedades sin inventar datos y compuerta **HITL**. Respaldado por suite de pruebas unitarias (`unittest`).
+
+- **[`qr-gemini-generator`](https://github.com/Cris-Diaz-EP/qr-gemini-generator)** — *Automatización Determinista en Python*
+  Utilidad en Python para generación reproducible de códigos QR desde configuraciones estructuradas (`links.json`), con sanitización de nombres de archivo, validación estricta de URLs y pruebas unitarias automatizadas.
 
 ---
 
-## Contacto
+## Investigación y Desarrollo (I+D)
+
+- **Protocolo Azimut** *(Desarrollo y documentación en repositorio privado)*
+  Arquitectura de gobernanza algorítmica y núcleo determinista en Python diseñado para orquestar flujos de IA con validación *fail-closed*, auditoría de linaje de metadatos, seudonimización local y control humano **HITL**.
+  *Nota: Por razones de resguardo metodológico y control de versiones, su código y documentación permanecen privados.*
+
+---
+
+## Contacto Profesional
 
 - **LinkedIn:** [Cristian Felipe González Díaz](https://www.linkedin.com/in/cristian-gonzalez-diaz-azimut/)
 - **GitHub:** [@Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
@@ -45,4 +56,12 @@ Especialista en **Arquitectura de Prompts**, **Gobernanza de Inteligencia Artifi
 
 > *"Tecnología auditable, gobernanza centrada en la persona y control determinista sobre cada salida."*
 
-*Copyright © 2026 Cristian Felipe González Díaz (`@Cris-Diaz-EP`). Todos los derechos reservados. Los repositorios públicos de este perfil se comparten únicamente con fines de demostración técnica y portafolio profesional.*
+### Derechos de autor y propiedad intelectual
+
+Copyright (c) 2026 Cristian Felipe González Díaz (`@Cris-Diaz-EP`). **Todos los derechos reservados.**
+
+La autoría intelectual, el diseño y los textos de este perfil y sus repositorios públicos pertenecen exclusivamente a Cristian Felipe González Díaz. Se publican únicamente con fines de demostración técnica, evaluación y portafolio profesional.
+
+**Se permite** su lectura, descarga (clonación) y uso personal o de evaluación interna sin fines de lucro, siempre que se conserve intacta la atribución de autoría original y la integridad de sus reglas.
+
+**Queda prohibido** corromper o alterar su contenido para presentarlo como obra propia, el plagio, la atribución de autoría ajena, su redistribución pública o su uso comercial sin autorización expresa y por escrito del autor. Consulta el archivo [`LICENSE`](LICENSE).
