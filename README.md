@@ -1,4 +1,4 @@
-# Cristian Felipe González Díaz (`@Cris-Diaz-EP`)
+﻿# Cristian Felipe González Díaz (`@Cris-Diaz-EP`)
 
 ### AI Orchestrator | Deterministic Python, Governance & QA
 
@@ -65,3 +65,5 @@ Intellectual authorship, design, and text in this profile and its public reposit
 **Permitted:** Reading, downloading (cloning), and personal or non-commercial internal evaluation, provided original authorship attribution and rule integrity remain intact.
 
 **Prohibited:** Corrupting or altering content to present it as original work of another party, plagiarism, false attribution, public redistribution, or commercial use without prior written authorization from the author. See [`LICENSE`](LICENSE).
+- **Time invested and estimated footprint:** Over **44 hours** of content creation, structuring, and repository updates on the platform with **Google AI Plus**, estimated at **~1,868,800 tokens** based on the author's formula: **128,000 tokens every 3 hours** across **44 hours** of work (**~1,868,800** estimated tokens; approximate author calculation, as the platform displays quota usage percentage rather than an exact system token counter).
+
