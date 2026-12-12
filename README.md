@@ -1,4 +1,4 @@
-﻿# Cristian Felipe González Díaz (`@Cris-Diaz-EP`)
+# Cristian Felipe González Díaz (`@Cris-Diaz-EP`)
 
 ### AI Orchestrator | Deterministic Python, Governance & QA
 
@@ -27,7 +27,7 @@ Specialist in high-fidelity instruction architecture, deterministic Python engin
 
 ## Technical Portfolio (Public Repositories)
 
-- **[`modo-blindado`](https://github.com/Cris-Diaz-EP/modo-blindado)** — *Governance & Prompt Orchestration*
+- **[`shielded-mode`](https://github.com/Cris-Diaz-EP/shielded-mode)** — *Governance & Prompt Orchestration*
   High-fidelity operational instruction (*Skill*) architecture with strict validation, document quality control, and Human-in-the-Loop (**HITL**) gating. Includes a complete technical documentation chain and functional test criteria using synthetic data.
 
 - **[`n3n`](https://github.com/Cris-Diaz-EP/n3n)** — *Deterministic Evaluation Engine & QA*
