@@ -35,14 +35,10 @@ Specialist in high-fidelity instruction architecture, deterministic Python engin
 
 ## Contact
 
-- **LinkedIn:** [Cristian Felipe González Díaz](https://www.linkedin.com/in/cristian-gonzalez-diaz-azimut/)
-- **GitHub:** [@Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
-- **Email:** [azimut.protocol@proton.me](mailto:azimut.protocol@proton.me)
+- **Direct Email:** [azimut.protocol@proton.me](mailto:azimut.protocol@proton.me)
 
 ---
 
 > *"Auditable technology, human-centered governance, and deterministic control over every output."*
 
 © 2026 Cristian Felipe González Díaz (`@Cris-Diaz-EP`) — Protocolo Azimut (All rights reserved). See [`LICENSE`](LICENSE).
-
-
