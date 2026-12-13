@@ -6,43 +6,30 @@ Specialist in high-fidelity instruction architecture, deterministic Python engin
 
 ---
 
-## Core Pillars & Methodology
+## Core Pillars
 
-### 1. AI Orchestration & Prompt Architecture
-- Design of *Master Skill Codes* and modular system instructions with strict separation of concerns.
-- Multi-model workflows with Human-in-the-Loop (**HITL**) validation gates to prevent unauthorized execution, hallucinations, or context drift.
-- Local pseudonymization prior to sending information to cloud models (`[CATEGORY_TYPE_n]`).
-
-### 2. Deterministic Python Engineering
-- Construction of reproducible validation engines and utilities with explicit rules and zero ambiguity.
-- Strict input sanitization, structured schema validation (`JSON`), and controlled error handling.
-- Coverage through automated unit tests (`unittest`) with measurable execution times and traceability.
-
-### 3. Governance, Auditing & Quality Assurance (QA)
-- Design of auditable operational frameworks focused on technical compliance, decision traceability, and intellectual property protection.
-- Stress testing and adversarial evaluation against prompt injection, rule evasion, and authority spoofing.
-- Structured technical documentation with a verifiable chain across architecture, tests, and operations.
+1. **AI Orchestration & Prompt Architecture** — Modular system instructions (*Skills*), multi-model workflows with mandatory **HITL** gates, and local pseudonymization (`[CATEGORY_TYPE_n]`) prior to cloud processing.
+2. **Deterministic Python Engineering** — Zero-ambiguity validation engines built on Python's standard library, strict `JSON` schema enforcement, *fail-closed* error handling, and automated `unittest` suites.
+3. **Governance, Auditing & QA** — Auditable technical chains, adversarial stress testing (prompt injection, rule evasion, authority spoofing), and verifiable execution traceability.
 
 ---
 
-## Technical Portfolio (Public Repositories)
+## Public Repositories
+
+- **[`n3n`](https://github.com/Cris-Diaz-EP/n3n)** — *Deterministic Rule-Evaluation Engine & QA*
+  Zero-dependency Python evaluation engine and HTTP API with *fail-closed* `rules.json` validation, `MAX_DEPTH=3` decomposition, `SHA-256` rule traceability, **HITL** gating, and **44** automated unit tests covering `APPROVED`, `REQUIRES_HITL`, and `NOISE_FAIL`.
 
 - **[`shielded-mode`](https://github.com/Cris-Diaz-EP/shielded-mode)** — *Governance & Prompt Orchestration*
-  High-fidelity operational instruction (*Skill*) architecture with strict validation, document quality control, and Human-in-the-Loop (**HITL**) gating. Includes a complete technical documentation chain and functional test criteria using synthetic data.
-
-- **[`n3n`](https://github.com/Cris-Diaz-EP/n3n)** — *Deterministic Evaluation Engine & QA*
-  Deterministic evaluation and export system with *fail-closed* architecture, controlled requirement decomposition, ambiguity blocking without inventing data, and **HITL** gating. Backed by an automated unit test suite (`unittest`).
+  High-fidelity operational instruction (*Skill*) architecture with strict validation, document quality control, and **HITL** gating, backed by a complete technical documentation chain and synthetic test criteria.
 
 - **[`qr-gemini-generator`](https://github.com/Cris-Diaz-EP/qr-gemini-generator)** — *Deterministic Python Automation*
-  Python utility for reproducible QR code generation from structured configurations (`links.json`), featuring filename sanitization, strict URL validation, and automated unit tests.
+  Reproducible QR code generator from structured `links.json` configurations featuring filename sanitization, strict URL validation, and automated unit tests.
 
 ---
 
 ## Research & Development (R&D)
 
-- **Protocolo Azimut** *(Development and documentation in a private repository)*
-  Algorithmic governance architecture and deterministic Python core designed to orchestrate AI workflows with *fail-closed* validation, metadata lineage auditing, local pseudonymization, and **HITL** human control.
-  *Note: For methodological protection and version control, its code and documentation remain private.*
+- **Protocolo Azimut** *(Private Repository)* — Proprietary AI governance framework and deterministic Python core for *fail-closed* validation, metadata lineage auditing, local pseudonymization, and human-in-the-loop control.
 
 ---
 
@@ -50,21 +37,12 @@ Specialist in high-fidelity instruction architecture, deterministic Python engin
 
 - **LinkedIn:** [Cristian Felipe González Díaz](https://www.linkedin.com/in/cristian-gonzalez-diaz-azimut/)
 - **GitHub:** [@Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
-- **Direct Email:** [azimut.protocol@proton.me](mailto:azimut.protocol@proton.me)
+- **Email:** [azimut.protocol@proton.me](mailto:azimut.protocol@proton.me)
 
 ---
 
 > *"Auditable technology, human-centered governance, and deterministic control over every output."*
 
-### Copyright & Intellectual Property
-
-Copyright (c) 2026 Cristian Felipe González Díaz (`@Cris-Diaz-EP`). **All rights reserved.**
-
-Intellectual authorship, design, and text in this profile and its public repositories belong exclusively to Cristian Felipe González Díaz. They are published solely for technical demonstration, evaluation, and professional portfolio purposes.
-
-**Permitted:** Reading, downloading (cloning), and personal or non-commercial internal evaluation, provided original authorship attribution and rule integrity remain intact.
-
-**Prohibited:** Corrupting or altering content to present it as original work of another party, plagiarism, false attribution, public redistribution, or commercial use without prior written authorization from the author. See [`LICENSE`](LICENSE).
-- **Time invested and estimated footprint:** Over **44 hours** of content creation, structuring, and repository updates on the platform with **Google AI Plus**, estimated at **~1,877,333 tokens** based on the author's formula: **128,000 tokens every 3 hours** across **44 hours** of work (**~1,877,333** estimated tokens; approximate author calculation, as the platform displays quota usage percentage rather than an exact system token counter).
+© 2026 Cristian Felipe González Díaz (`@Cris-Diaz-EP`) — Protocolo Azimut (All rights reserved). See [`LICENSE`](LICENSE).
 
 
