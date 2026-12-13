@@ -1,4 +1,4 @@
-# Cristian Felipe González Díaz (`@Cris-Diaz-EP`)
+# Cris Díaz (`@Cris-Diaz-EP`)
 
 ### AI Orchestrator | Deterministic Python, Governance & QA
 
@@ -41,4 +41,4 @@ Specialist in high-fidelity instruction architecture, deterministic Python engin
 
 > *"Auditable technology, human-centered governance, and deterministic control over every output."*
 
-© 2026 Cristian Felipe González Díaz (`@Cris-Diaz-EP`) — Protocolo Azimut (All rights reserved). See [`LICENSE`](LICENSE).
+© 2026 Cris Díaz (`@Cris-Diaz-EP`). All rights reserved. See [`LICENSE`](LICENSE).
