@@ -29,7 +29,7 @@ Specialist in high-fidelity instruction architecture, deterministic Python engin
 
 ## Research & Development (R&D)
 
-- **Protocolo Azimut** *(Private Repository)* — Proprietary AI governance framework and deterministic Python core for *fail-closed* validation, metadata lineage auditing, local pseudonymization, and human-in-the-loop control.
+- **Protocolo Azimut** *(Private Repository)* — Proprietary AI governance framework and deterministic Python core for *fail-closed* validation, metadata lineage auditing, local pseudonymization, and human-in-the-loop (**HITL**) control. Verified with typed failure traceability across local ingestion and model adapters, and a **53**-test automated `unittest` suite executed with `-W error`.
 
 ---
 
